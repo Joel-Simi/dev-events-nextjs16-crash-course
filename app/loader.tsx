@@ -1,7 +1,7 @@
 const Loader = () => {
     return(
         <div>
-            <h1>Loader</h1>
+            <h1>___Spiner___</h1>
         </div>
     )
 }
